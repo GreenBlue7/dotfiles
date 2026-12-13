@@ -38,6 +38,8 @@ brew "starship"
 brew "tree"
 # Parser generator tool
 brew "tree-sitter-cli"
+# Play, record, convert, and stream audio and video
+brew "ffmpeg"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
 # Shell extension to navigate your filesystem faster
